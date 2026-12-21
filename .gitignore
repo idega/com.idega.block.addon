@@ -8,3 +8,14 @@ target
 .DS_Store
 .externalToolBuilders
 maven-eclipse.xml
+/com.idega.ascertia/
+/com.idega.block.form/
+/com.idega.block.sso/
+/com.idega.formbuilder/
+/com.idega.openid/
+/com.idega.xformsmanager/
+/com.idega.xroad/
+/com.idega.xroad.client/
+/is.fmr.landskra/
+/net.sourceforge.hsqldb/
+/org.chiba.web/

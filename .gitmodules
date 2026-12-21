@@ -14,10 +14,6 @@
 	path = com.idega.block.staff
 	url = ../com.idega.block.staff.git
 	ignore = all
-[submodule "com.idega.formbuilder"]
-	path = com.idega.formbuilder
-	url = ../com.idega.formbuilder.git
-	ignore = all
 [submodule "com.idega.block.finance"]
 	path = com.idega.block.finance
 	url = ../com.idega.block.finance.git
@@ -26,17 +22,9 @@
 	path = is.idega.iceland
 	url = ../is.idega.iceland.git
 	ignore = all
-[submodule "com.idega.block.sso"]
-	path = com.idega.block.sso
-	url = ../com.idega.block.sso.git
-	ignore = all
 [submodule "is.idega.block.modernus.svarbox"]
 	path = is.idega.block.modernus.svarbox
 	url = ../is.idega.block.modernus.svarbox.git
-	ignore = all
-[submodule "com.idega.ascertia"]
-	path = com.idega.ascertia
-	url = ../com.idega.ascertia.git
 	ignore = all
 [submodule "com.idega.block.contract"]
 	path = com.idega.block.contract
@@ -78,17 +66,9 @@
 	path = com.idega.block.pdf
 	url = ../com.idega.block.pdf.git
 	ignore = all
-[submodule "net.sourceforge.hsqldb"]
-	path = net.sourceforge.hsqldb
-	url = ../net.sourceforge.hsqldb.git
-	ignore = all
 [submodule "com.idega.block.creditcard"]
 	path = com.idega.block.creditcard
 	url = ../com.idega.block.creditcard.git
-	ignore = all
-[submodule "com.idega.xformsmanager"]
-	path = com.idega.xformsmanager
-	url = ../com.idega.xformsmanager.git
 	ignore = all
 [submodule "is.idega.block.weather"]
 	path = is.idega.block.weather
@@ -154,10 +134,6 @@
 	path = com.idega.block.beanshell
 	url = ../com.idega.block.beanshell.git
 	ignore = all
-[submodule "is.fmr.landskra"]
-	path = is.fmr.landskra
-	url = ../is.fmr.landskra.git
-	ignore = all
 [submodule "com.sapdb.database"]
 	path = com.sapdb.database
 	url = ../com.sapdb.database.git
@@ -174,10 +150,6 @@
 	path = com.idega.block.email
 	url = ../com.idega.block.email.git
 	ignore = all
-[submodule "org.chiba.web"]
-	path = org.chiba.web
-	url = ../org.chiba.web.git
-	ignore = all
 [submodule "com.idega.block.banner"]
 	path = com.idega.block.banner
 	url = ../com.idega.block.banner.git
@@ -190,17 +162,9 @@
 	path = com.idega.block.elight
 	url = ../com.idega.block.elight.git
 	ignore = all
-[submodule "com.idega.block.form"]
-	path = com.idega.block.form
-	url = ../com.idega.block.form.git
-	ignore = all
 [submodule "com.idega.block.text"]
 	path = com.idega.block.text
 	url = ../com.idega.block.text.git
-	ignore = all
-[submodule "com.idega.openid"]
-	path = com.idega.openid
-	url = ../com.idega.openid.git
 	ignore = all
 [submodule "com.idega.block.caldav"]
 	path = com.idega.block.caldav
@@ -210,10 +174,6 @@
 	path = com.idega.block.social
 	url = ../com.idega.block.social.git
 	ignore = all
-[submodule "com.idega.xroad"]
-	path = com.idega.xroad
-	url = ../com.idega.xroad.git
-	ignore = all
 [submodule "com.idega.mobile"]
 	path = com.idega.mobile
 	url = ../com.idega.mobile.git
@@ -221,10 +181,6 @@
 [submodule "com.idega.restful"]
 	path = com.idega.restful
 	url = ../com.idega.restful.git
-	ignore = all
-[submodule "com.idega.xroad.client"]
-	path = com.idega.xroad.client
-	url = ../com.idega.xroad.client.git
 	ignore = all
 [submodule "com.idega.block.oauth2.client"]
 	path = com.idega.block.oauth2.client
